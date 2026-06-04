@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>
+      Инвестиции 20 000 € на 10 лет | Прогноз, стратегии, налоги в Италии
+    </title>
+
+    <!-- SEO и соцсети (Description + Open Graph) -->
+    <meta
+      name="description"
+      content="Как инвестировать 20 000 евро на 10 лет в Италии? 3 стратегии с ETF (MSCI World, Emerging, облигации). Прогноз роста по сценариям (5,5% / 7,5% / 9,5%) с учётом налога 26% (regime amministrato). Узнайте, сколько может стать ваш капитал через 10 и 20 лет."
+    />
+    <meta
+      property="og:title"
+      content="Инвестиции 20 000 евро на 10 лет — расчёт и стратегии"
+    />
+    <meta
+      property="og:description"
+      content="Готовый план для резидентов Италии: как распределить 20 000 €, прогноз доходности с учётом налога 26% и сложного процента. Три подхода: один ETF, два ETF или портфель с облигациями."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://via.placeholder.com/1200x630?text=Investimenti+20.000+Euro"
+    />
+    <!-- Замените на реальную картинку, если есть -->
+    <meta property="og:url" content="https://ваша-ссылка-на-файл" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #0b1120;
+        font-family: "Inter", sans-serif;
+        color: #eff3f8;
+        line-height: 1.5;
+        padding: 2rem 1.5rem;
+      }
+
+      .container {
+        max-width: 1300px;
+        margin: 0 auto;
+      }
+
+      .glow-text {
+        text-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+      }
+
+      .hero {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+      .hero h1 {
+        font-size: 2.6rem;
+        font-weight: 800;
+        background: linear-gradient(135deg, #b2f0ff, #38bdf8, #7c3aed);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.75rem;
+      }
+      .badge {
+        display: inline-block;
+        background: rgba(56, 189, 248, 0.15);
+        backdrop-filter: blur(4px);
+        border-radius: 40px;
+        padding: 0.3rem 1.2rem;
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: #7dd3fc;
+        border: 1px solid rgba(56, 189, 248, 0.4);
+        margin-bottom: 1rem;
+      }
+      .hero p {
+        max-width: 700px;
+        margin: 0 auto;
+        color: #a1b5c9;
+        font-size: 1.05rem;
+      }
+
+      .stat-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+      }
+      .stat-card {
+        background: #111827;
+        border-radius: 2rem;
+        padding: 1.2rem 1.8rem;
+        box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.5);
+        border: 1px solid #1f2a3a;
+        flex: 1;
+        min-width: 150px;
+        text-align: center;
+        transition: all 0.2s ease;
+      }
+      .stat-card:hover {
+        border-color: #38bdf8;
+        transform: translateY(-3px);
+        background: #121927;
+      }
+      .stat-number {
+        font-size: 2.1rem;
+        font-weight: 800;
+        color: #38bdf8;
+        line-height: 1.2;
+      }
+      .stat-label {
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: #7e95b0;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .strategy-tabs {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+      }
+      .tab-btn {
+        background: #111827;
+        border: 1px solid #283548;
+        padding: 0.7rem 1.6rem;
+        border-radius: 60px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        cursor: pointer;
+        transition: all 0.2s;
+        color: #b9cfe7;
+      }
+      .tab-btn.active {
+        background: #0f2b3f;
+        border-color: #38bdf8;
+        color: white;
+        box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+      }
+      .tab-btn:hover:not(.active) {
+        background: #1a2538;
+        border-color: #54799b;
+        color: #e2edf7;
+      }
+
+      .allocation-panel {
+        background: #0e1622;
+        border-radius: 2rem;
+        box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.6);
+        padding: 2rem 1.8rem;
+        margin-bottom: 2.5rem;
+        border: 1px solid #202a3a;
+      }
+
+      .strategy-name {
+        font-size: 1.8rem;
+        font-weight: 700;
+        background: linear-gradient(95deg, #e0f2fe, #a5d8ff);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+      .strategy-desc {
+        color: #8da3bb;
+        border-left: 3px solid #38bdf8;
+        padding-left: 1rem;
+        margin-bottom: 2rem;
+        font-size: 0.95rem;
+      }
+      .pie-chart-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 2rem;
+      }
+      .chart-box {
+        flex: 1.2;
+        min-width: 220px;
+        display: flex;
+        justify-content: center;
+      }
+      .legend-box {
+        flex: 1;
+        min-width: 260px;
+      }
+      .legend-item {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+        flex-wrap: wrap;
+        background: #0b111e;
+        padding: 0.4rem 0.8rem;
+        border-radius: 60px;
+      }
+      .legend-color {
+        width: 20px;
+        height: 20px;
+        border-radius: 20px;
+      }
+      .legend-label {
+        font-weight: 500;
+        flex: 1;
+        font-size: 0.9rem;
+      }
+      .legend-percent {
+        font-weight: 700;
+        color: #38bdf8;
+      }
+      .legend-euro {
+        font-family: monospace;
+        font-size: 0.85rem;
+        color: #9bb4d0;
+      }
+      .ticker-info {
+        font-size: 0.7rem;
+        background: #1a2538;
+        padding: 0.2rem 0.6rem;
+        border-radius: 40px;
+        font-family: monospace;
+      }
+      .buy-steps {
+        margin-top: 1.8rem;
+        background: #0a0f1a;
+        padding: 1.2rem 1.5rem;
+        border-radius: 1.5rem;
+        font-size: 0.9rem;
+        border: 1px solid #202a3a;
+      }
+
+      /* Секция доходности */
+      .returns-section {
+        margin: 2rem 0 1.5rem;
+        background: linear-gradient(145deg, #0a1120, #07111f);
+        border-radius: 2rem;
+        padding: 1.8rem;
+        border: 1px solid #2a3a4e;
+        box-shadow: 0 10px 25px -8px black;
+      }
+      .returns-title {
+        font-size: 1.6rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-bottom: 1rem;
+      }
+      .returns-sub {
+        color: #94a9c2;
+        margin-bottom: 1.8rem;
+        border-left: 3px solid #38bdf8;
+        padding-left: 1rem;
+      }
+      .forecast-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: space-between;
+      }
+      .forecast-card {
+        background: #0f1825;
+        border-radius: 1.5rem;
+        flex: 1;
+        min-width: 240px;
+        padding: 1.5rem;
+        text-align: center;
+        border: 1px solid #253446;
+        transition: transform 0.2s;
+      }
+      .forecast-card:hover {
+        transform: scale(1.02);
+        border-color: #38bdf8;
+        background: #111d2c;
+      }
+      .years-badge {
+        font-size: 1.8rem;
+        font-weight: 800;
+        background: linear-gradient(145deg, #38bdf8, #818cf8);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+      .scenario {
+        display: flex;
+        justify-content: space-between;
+        margin: 0.8rem 0;
+        padding: 0.5rem 0;
+        border-bottom: 1px dashed #2a3a55;
+      }
+      .scenario-name {
+        font-weight: 500;
+      }
+      .scenario-value {
+        font-weight: 700;
+        font-family: monospace;
+        font-size: 1.2rem;
+      }
+      .optimistic {
+        color: #6ee7b7;
+      }
+      .moderate {
+        color: #fbbf24;
+      }
+      .conservative {
+        color: #f87171;
+      }
+      .small-note {
+        font-size: 0.7rem;
+        color: #6e85a3;
+        margin-top: 1rem;
+      }
+      .highlight-number {
+        font-size: 1.7rem;
+        font-weight: 800;
+      }
+      hr {
+        margin: 1rem 0;
+        border-color: #233050;
+      }
+      .broker-note {
+        background: #0c1422;
+        border-radius: 1.2rem;
+        padding: 1rem 1.5rem;
+        font-size: 0.85rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        border: 1px solid #293750;
+      }
+      .footer-note {
+        text-align: center;
+        font-size: 0.7rem;
+        color: #5f7895;
+        margin-top: 2rem;
+        border-top: 1px solid #1f2a3c;
+        padding-top: 1.5rem;
+      }
+      canvas {
+        max-width: 220px;
+        width: 100%;
+        height: auto;
+        background: #0b1120;
+        border-radius: 50%;
+        filter: drop-shadow(0 0 6px #38bdf840);
+      }
+      @media (max-width: 700px) {
+        body {
+          padding: 1rem;
+        }
+        .hero h1 {
+          font-size: 1.8rem;
+        }
+        .forecast-card {
+          min-width: 100%;
+        }
+      }
+      button {
+        background: none;
+        border: none;
+        font-family: inherit;
+      }
+      strong {
+        color: #6ac9ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <div class="badge">🇮🇹 Налоговый режим amministrato · Италия</div>
+        <h1>💰 20 000 € инвестиций<br />на 10 лет: сколько вырастет?</h1>
+        <p>
+          Готовые стратегии распределения капитала, прогноз доходности с учётом
+          сложного процента и налога 26%.
+        </p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-number">€20 000</div>
+          <div class="stat-label">СТАРТОВЫЙ КАПИТАЛ</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">+7–9%</div>
+          <div class="stat-label">ИСТОРИЧЕСКАЯ ДОХОДНОСТЬ MSCI WORLD</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">26%</div>
+          <div class="stat-label">НАЛОГ НА ПРИБЫЛЬ (ИТАЛИЯ)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">TER ~0.20%</div>
+          <div class="stat-label">ГОДОВЫЕ КОМИССИИ ETF</div>
+        </div>
+      </div>
+
+      <div class="strategy-tabs">
+        <button class="tab-btn active" data-strategy="one">
+          🌟 Один ETF (MSCI World)
+        </button>
+        <button class="tab-btn" data-strategy="two">
+          🌍 Два ETF (World + Emerging)
+        </button>
+        <button class="tab-btn" data-strategy="three">
+          🛡️ Три фонда (+Облигации)
+        </button>
+      </div>
+
+      <div id="allocationPanel" class="allocation-panel">
+        <div id="dynamicContent">Загрузка...</div>
+      </div>
+
+      <!-- БЛОК ПРОГНОЗА ДОХОДНОСТИ ДЛЯ 20 000 € НА 10 И 20 ЛЕТ -->
+      <div class="returns-section">
+        <div class="returns-title">
+          📈 Потенциал роста:
+          <span class="glow-text">20 000€ → через 10 и 20 лет</span>
+        </div>
+        <div class="returns-sub">
+          Основано на исторической доходности мирового рынка акций (MSCI World,
+          1970–2025). Три сценария:
+          <strong>консервативный (5,5% годовых)</strong>,
+          <strong>умеренный (7,5%)</strong>,
+          <strong>оптимистичный (9,5%)</strong>. *Все суммы приведены
+          <strong>ПОСЛЕ уплаты налога 26%</strong> (режим amministrato) и
+          учитывают сложный процент.
+        </div>
+        <div class="forecast-grid">
+          <!-- 10 ЛЕТ -->
+          <div class="forecast-card">
+            <div class="years-badge">🔮 10 ЛЕТ</div>
+            <div class="scenario">
+              <span class="scenario-name">📉 Консервативный (5,5%)</span
+              ><span class="scenario-value conservative" id="return10Low"
+                >-- €</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">📊 Умеренный (7,5%)</span
+              ><span class="scenario-value moderate" id="return10Mid"
+                >-- €</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">🚀 Оптимистичный (9,5%)</span
+              ><span class="scenario-value optimistic" id="return10High"
+                >-- €</span
+              >
+            </div>
+            <div class="small-note">
+              *Чистая прибыль после вычета налога 26%.
+            </div>
+          </div>
+          <!-- 20 ЛЕТ -->
+          <div class="forecast-card">
+            <div class="years-badge">⏳ 20 ЛЕТ</div>
+            <div class="scenario">
+              <span class="scenario-name">📉 Консервативный (5,5%)</span
+              ><span class="scenario-value conservative" id="return20Low"
+                >-- €</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">📊 Умеренный (7,5%)</span
+              ><span class="scenario-value moderate" id="return20Mid"
+                >-- €</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">🚀 Оптимистичный (9,5%)</span
+              ><span class="scenario-value optimistic" id="return20High"
+                >-- €</span
+              >
+            </div>
+            <div class="small-note">
+              Сложный процент раскрывает потенциал на длинном горизонте.
+            </div>
+          </div>
+          <!-- ЭФФЕКТ КОМПАУНДИНГА -->
+          <div class="forecast-card">
+            <div class="years-badge">✨ СЛОЖНЫЙ ПРОЦЕНТ</div>
+            <div class="scenario">
+              <span class="scenario-name">📌 За 10 лет (умеренный):</span
+              ><span class="scenario-value moderate" id="compound10Example"
+                >20 000€ → ~??€</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">📌 Чистая прибыль:</span
+              ><span class="scenario-value optimistic" id="netGain10"
+                >+ ?? €</span
+              >
+            </div>
+            <div class="scenario">
+              <span class="scenario-name">📌 За 20 лет (умеренный):</span
+              ><span class="scenario-value moderate" id="compound20Example"
+                >20 000€ → ~??€</span
+              >
+            </div>
+            <div class="small-note">
+              Регулярные довложения могут кратно увеличить результат.
+            </div>
+          </div>
+        </div>
+        <div class="small-note" style="text-align: center; margin-top: 1rem">
+          ⚠️ Прогноз носит статистический характер. Историческая доходность не
+          гарантирует будущих результатов. Инвестиции сопряжены с риском
+          частичной потери капитала.
+        </div>
+      </div>
+
+      <div class="broker-note">
+        <div>
+          📌
+          <strong>Рекомендованные брокеры (Италия, regime amministrato)</strong>
+          — Trade Republic, Directa SIM, Fineco. Налог 26% удерживается
+          автоматически при продаже.
+        </div>
+        <div>
+          ⚡ <strong>Комиссия за сделку:</strong> от 1€ до 3€. При капитале 20
+          000€ влияние минимально.
+        </div>
+      </div>
+      <div class="footer-note">
+        * Расчёт: капитал × (1 + доходность)^лет = валовая сумма; налог 26%
+        уплачивается только с прироста капитала. Инфляция не учтена.<br />
+        ** Доходность указана в евро без учёта возможного валютного риска (ETF с
+        хеджированием или без — уточняйте у брокера).
+      </div>
+    </div>
+
+    <script>
+      // СТРАТЕГИИ (адаптированы под 20 000 €)
+      const strategies = {
+        one: {
+          name: "✨ Один ETF – MSCI World (развитые страны)",
+          description:
+            "Максимальная простота: один фонд на 1500+ компаний мира. Идеально для долгосрочного инвестора.",
+          allocations: [
+            {
+              name: "iShares Core MSCI World UCITS ETF (Acc)",
+              ticker: "EUNL / IWDA",
+              percent: 100,
+              color: "#2C7CB6",
+              amount: 20000,
+            },
+          ],
+          buyNote:
+            "На 20 000€ вы купите около 200 паёв (цена ~95€ за штуку). Можно приобрести на бирже Xetra или Borsa Italiana.",
+          extraTip:
+            "TER 0,20%, фонд аккумулирующий — дивиденды реинвестируются автоматически.",
+        },
+        two: {
+          name: "🌐 Два ETF – MSCI World + Развивающиеся рынки",
+          description:
+            "Глобальное покрытие: добавляем Китай, Индию, Бразилию. Потенциально более высокая доходность.",
+          allocations: [
+            {
+              name: "iShares Core MSCI World UCITS ETF (Acc)",
+              ticker: "EUNL",
+              percent: 75,
+              color: "#2F86B3",
+              amount: 15000,
+            },
+            {
+              name: "Amundi MSCI Emerging Markets UCITS ETF EUR (C)",
+              ticker: "AEEM",
+              percent: 25,
+              color: "#5FA7CF",
+              amount: 5000,
+            },
+          ],
+          buyNote:
+            "Покупка двух ETF: 15 000€ в EUNL и 5 000€ в AEEM. Комиссия около 2-3€ за сделку.",
+          extraTip:
+            "Соотношение 75/25 близко к рыночной капитализации. Рекомендуется раз в год проводить ребалансировку.",
+        },
+        three: {
+          name: "⚖️ Три фонда – Акции + Облигации",
+          description:
+            "Добавьте глобальные облигации для снижения волатильности. Сбалансированный портфель.",
+          allocations: [
+            {
+              name: "iShares Core MSCI World UCITS ETF (Acc)",
+              ticker: "EUNL",
+              percent: 65,
+              color: "#2C7BB6",
+              amount: 13000,
+            },
+            {
+              name: "Amundi MSCI Emerging Markets UCITS ETF EUR (C)",
+              ticker: "AEEM",
+              percent: 20,
+              color: "#4F9BC9",
+              amount: 4000,
+            },
+            {
+              name: "iShares Global Aggregate Bond UCITS ETF EUR Hedged (Acc)",
+              ticker: "EUNH",
+              percent: 15,
+              color: "#6F9F7A",
+              amount: 3000,
+            },
+          ],
+          buyNote:
+            "Распределение: 13 000€ + 4 000€ + 3 000€. Облигации снижают просадки портфеля.",
+          extraTip:
+            "Подходит для инвесторов с горизонтом от 7 лет и умеренным отношением к риску.",
+        },
+      };
+
+      // Функция отрисовки круговой диаграммы
+      function drawPieFor(allocations, canvasId) {
+        const canvas = document.getElementById(canvasId);
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        const total = allocations.reduce((sum, a) => sum + a.percent, 0);
+        let startAngle = -Math.PI / 2;
+        const w = canvas.width,
+          h = canvas.height;
+        const centerX = w / 2,
+          centerY = h / 2;
+        const radius = Math.min(w, h) * 0.38;
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < allocations.length; i++) {
+          const angle = (allocations[i].percent / total) * 2 * Math.PI;
+          const endAngle = startAngle + angle;
+          ctx.beginPath();
+          ctx.fillStyle = allocations[i].color;
+          ctx.moveTo(centerX, centerY);
+          ctx.arc(centerX, centerY, radius, startAngle, endAngle);
+          ctx.fill();
+          startAngle = endAngle;
+        }
+        ctx.beginPath();
+        ctx.arc(centerX, centerY, radius, 0, 2 * Math.PI);
+        ctx.strokeStyle = "#1E2A44";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.fillStyle = "#F0F6FF";
+        ctx.font = "bold 14px 'Inter'";
+        ctx.fillText("20 000€", centerX - 32, centerY + 5);
+      }
+
+      function renderStrategy(key) {
+        const strat = strategies[key];
+        let updated = strat.allocations.map((a) => ({
+          ...a,
+          amount: Math.round((a.percent / 100) * 20000),
+        }));
+        let sum = updated.reduce((s, a) => s + a.amount, 0);
+        if (sum !== 20000 && updated.length)
+          updated[updated.length - 1].amount += 20000 - sum;
+
+        let legendHtml = "";
+        updated.forEach((item) => {
+          legendHtml += `
+                <div class="legend-item">
+                    <div class="legend-color" style="background: ${item.color};"></div>
+                    <div class="legend-label">${item.name} <span class="ticker-info">${item.ticker}</span></div>
+                    <div class="legend-percent">${item.percent}%</div>
+                    <div class="legend-euro">${item.amount.toLocaleString()} €</div>
+                </div>
+            `;
+        });
+
+        const html = `
+            <div class="strategy-name">${strat.name}</div>
+            <div class="strategy-desc">${strat.description}</div>
+            <div class="pie-chart-container">
+                <div class="chart-box">
+                    <canvas id="pieCanvasStrategy" width="250" height="250" style="max-width:210px; width:100%; height:auto; border-radius: 50%;"></canvas>
+                </div>
+                <div class="legend-box">${legendHtml}</div>
+            </div>
+            <div class="buy-steps">
+                <div class="steps-title">📋 Как инвестировать 20 000 € (пошагово)</div>
+                <ul style="margin-left: 1.2rem; margin-top: 0.4rem;">
+                    <li><strong>1.</strong> Откройте брокерский счёт с режимом amministrato (Trade Republic, Directa, Fineco).</li>
+                    <li><strong>2.</strong> Пополните счёт на 20 000 € с вашего итальянского банковского счёта.</li>
+                    <li><strong>3.</strong> Найдите тикеры: ${updated.map((t) => t.ticker).join(", ")}.</li>
+                    <li><strong>4.</strong> Разместите рыночную заявку (Market Order) на нужные суммы.</li>
+                </ul>
+                <div style="margin-top: 0.7rem; background:#0F1825; border-radius: 1rem; padding:0.6rem 1rem;">
+                    💡 ${strat.buyNote}<br>
+                    🌟 ${strat.extraTip}
+                </div>
+            </div>
+        `;
+        document.getElementById("dynamicContent").innerHTML = html;
+        setTimeout(() => {
+          const canv = document.getElementById("pieCanvasStrategy");
+          if (canv) {
+            canv.width = 250;
+            canv.height = 250;
+            drawPieFor(updated, "pieCanvasStrategy");
+          }
+        }, 20);
+      }
+
+      // Расчёт доходности для 20 000 €
+      function computeReturns() {
+        const initial = 20000;
+        const scenarios = [
+          { name: "low", rate: 0.055, label: "Консервативный" },
+          { name: "mid", rate: 0.075, label: "Умеренный" },
+          { name: "high", rate: 0.095, label: "Оптимистичный" },
+        ];
+        const years = [10, 20];
+        const results = { 10: {}, 20: {} };
+        for (let y of years) {
+          for (let s of scenarios) {
+            const grossValue = initial * Math.pow(1 + s.rate, y);
+            const grossProfit = grossValue - initial;
+            const tax = grossProfit * 0.26;
+            const netValue = grossValue - tax;
+            results[y][s.name] = netValue;
+          }
+        }
+        document.getElementById("return10Low").innerHTML =
+          Math.round(results[10]["low"]).toLocaleString() + " €";
+        document.getElementById("return10Mid").innerHTML =
+          Math.round(results[10]["mid"]).toLocaleString() + " €";
+        document.getElementById("return10High").innerHTML =
+          Math.round(results[10]["high"]).toLocaleString() + " €";
+        document.getElementById("return20Low").innerHTML =
+          Math.round(results[20]["low"]).toLocaleString() + " €";
+        document.getElementById("return20Mid").innerHTML =
+          Math.round(results[20]["mid"]).toLocaleString() + " €";
+        document.getElementById("return20High").innerHTML =
+          Math.round(results[20]["high"]).toLocaleString() + " €";
+
+        const moderate10 = results[10]["mid"];
+        const netGain10 = moderate10 - initial;
+        document.getElementById("compound10Example").innerHTML =
+          `20 000€ → ${Math.round(moderate10).toLocaleString()}€`;
+        document.getElementById("netGain10").innerHTML =
+          `+ ${Math.round(netGain10).toLocaleString()} €`;
+
+        const moderate20 = results[20]["mid"];
+        document.getElementById("compound20Example").innerHTML =
+          `20 000€ → ${Math.round(moderate20).toLocaleString()}€`;
+      }
+
+      // Управление вкладками
+      let currentStrategy = "one";
+      function setActiveStrategy(key) {
+        currentStrategy = key;
+        document.querySelectorAll(".tab-btn").forEach((btn) => {
+          if (btn.getAttribute("data-strategy") === key)
+            btn.classList.add("active");
+          else btn.classList.remove("active");
+        });
+        renderStrategy(key);
+      }
+
+      document.addEventListener("DOMContentLoaded", () => {
+        computeReturns();
+        setActiveStrategy("one");
+        const btns = document.querySelectorAll(".tab-btn");
+        btns.forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            const strat = btn.getAttribute("data-strategy");
+            if (strat) setActiveStrategy(strat);
+          });
+        });
+        window.addEventListener("resize", () => {
+          if (currentStrategy) renderStrategy(currentStrategy);
+        });
+      });
+    </script>
+  </body>
+</html>
